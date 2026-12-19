@@ -15,6 +15,10 @@ body {
   line-height: 1.6;
 }
 
+header {
+				margin-block-end: 2em;
+}
+
 h1 {
   text-align: center;
 }
@@ -58,17 +62,42 @@ sup {
   font-size: 0.7em;
 }
 
+li {
+				margin-block: 0.5em;
+}
+
 table {
   border-collapse: collapse;
   width: 100%;
+	margin-block: 2em;
+  break-inside: avoid;
 
-  tr:nth-child(even) td {
-    border-block-end: 0.1ch dotted;
-  }
+	th {
+		border-block-end: 2px solid;
+	}
+}
+
+.subtitle {
+				text-align: center;
+				font-style: italic;
+
+				em {
+								font-style: normal;
+				}
 }
 
 @page {
   size: letter;
-  margin: 1in;
+  margin: 0.5in;
+
+	body {
+					max-width: 100%;
+					width: 100%;
+	}
+
+	table {
+					break-inside: avoid;
+
+	}
 }
 
